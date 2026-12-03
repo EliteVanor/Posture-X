@@ -154,8 +154,8 @@ PostureX started as a 24-hour hackathon project in March 2025. The original repo
 
 | Person | v0 hackathon role |
 |---|---|
-| **Khoi Bui** | Frontend: camera capture, monitoring flow, frontend–API integration. Also worked on the backend API. |
-| Apisan | Frontend: dashboard and setup pages, styling |
+| **Khoi Bui** | Frontend: camera capture, monitoring flow, frontend–API integration. |
+| Cesar Apisan | Frontend: dashboard and setup pages, styling |
 | Anthony Lu | Backend: Flask API endpoints |
 | [Ryan Xie](https://github.com/ryanraen) | Backend: posture detection with OpenCV and MediaPipe |
 
