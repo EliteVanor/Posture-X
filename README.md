@@ -6,6 +6,8 @@ Pose detection runs **entirely in your browser** with MediaPipe. Video never lea
 
 **[▶ Try the live demo](https://elitevanor.github.io/Posture-X/)** (Chrome, Edge or Firefox on a laptop with a webcam)
 
+> **Versions:** v0 is the original 24-hour hackathon build from March 2025, made by a team of four. v1, the version in the live demo, is a 2026 rebuild written with AI coding assistance (Claude Code), directed and reviewed by Khoi Bui. See [Status and roadmap](#status-and-roadmap) and [Team and credits](#team-and-credits).
+
 <!-- Demo GIF: save it as docs/demo.gif and uncomment the line below.
 ![PostureX detecting a slouch in real time](docs/demo.gif)
 -->
@@ -138,7 +140,7 @@ python app.py
 | Version | What changed |
 |---|---|
 | **v0**: hackathon (March 2025) | Team build in about 24 hours: Flask + OpenCV/MediaPipe backend, HTML/JS frontend, frames sent to the server once per second |
-| **v1**: live demo (this version) | Detection moved into the browser, calibration averaged over 2 s, 2-second alert hold, real daily stats and 7-day chart, guided setup that works, unit tests, CI, GitHub Pages deploy |
+| **v1**: live demo, 2026 rebuild (this version) | Detection moved into the browser, calibration averaged over 2 s, 2-second alert hold, real daily stats and 7-day chart, guided setup that works, unit tests, CI, GitHub Pages deploy |
 | **v2**: planned | Fix the backend (per-user calibration, missing-record crashes), store accounts and stats in a database, sync stats from the browser |
 | **v3**: planned | Measure accuracy: record labeled sitting clips, report precision and recall for the threshold rules, and compare them with a small classifier trained on the landmarks |
 
@@ -159,6 +161,6 @@ PostureX started as a 24-hour hackathon project in March 2025. The original repo
 | Anthony Lu | Backend: Flask API endpoints |
 | [Ryan Xie](https://github.com/ryanraen) | Backend: posture detection with OpenCV and MediaPipe |
 
-**v1 rebuild (in-browser detection, tests, CI, deploy) by Khoi Bui.**
+**v1 rebuild (2026): in-browser detection, tests, CI and deploy. Written with AI coding assistance (Claude Code), directed and reviewed by Khoi Bui.**
 
 Built with [MediaPipe Tasks Vision](https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker) and [Chart.js](https://www.chartjs.org/).
